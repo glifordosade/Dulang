@@ -1,0 +1,28 @@
+# Craft Anything workspace artifacts & reference files (not part of app repo)
+/attachments/
+/capture/
+/checks/
+/inbox/
+/investigation.cany/
+/reference/
+/build-activity.log
+/usage.json
+/craft.json
+/feed.json
+/transcript.json
+
+# App build artifacts & dependencies
+/app/target/
+/app/dist/
+/app/gen/schemas/
+/app/shots/
+/app/frontend/node_modules/
+/app/frontend/dist/
+
+# Logs, environment & OS/Editor files
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example

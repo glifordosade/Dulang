@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "min_valid_pid",
+      "group": "validation",
+      "value": 2,
+      "unit": "pid",
+      "source": "flyenv-helper function 0x5178c0 (helper-go/utils.ValidatePID)"
+    },
+    {
+      "name": "min_valid_port",
+      "group": "validation",
+      "value": 1,
+      "unit": "port",
+      "source": "flyenv-helper function 0x5179c0 (helper-go/utils.ValidatePort)"
+    },
+    {
+      "name": "max_valid_port",
+      "group": "validation",
+      "value": 65535,
+      "unit": "port",
+      "source": "flyenv-helper function 0x5179c0 (helper-go/utils.ValidatePort)"
+    },
+    {
+      "name": "hosts_file_max_bytes",
+      "group": "hosts",
+      "value": 1048576,
+      "unit": "bytes",
+      "source": "flyenv-helper function 0x57bf20 (main.readHostsFile, limit 0x100001)"
+    },
+    {
+      "name": "hosts_begin_marker",
+      "group": "hosts",
+      "value": "#X-HOSTS-BEGIN#",
+      "source": "flyenv-helper function 0x57d4e0 (main.mergeManagedHosts)"
+    },
+    {
+      "name": "hosts_end_marker",
+      "group": "hosts",
+      "value": "#X-HOSTS-END#",
+      "source": "flyenv-helper function 0x57d4e0 (main.mergeManagedHosts)"
+    },
+    {
+      "name": "hosts_digest_hex_length",
+      "group": "hosts",
+      "value": 64,
+      "unit": "chars",
+      "source": "flyenv-helper function 0x578860 (main.dispatchHosts, Digest.len == 0x40)"
+    },
+    {
+      "name": "request_replay_window_ms",
+      "group": "security",
+      "value": 300000,
+      "unit": "ms",
+      "source": "flyenv-helper function 0x574100 (main.(*AppHelper).validateFreshRequest)"
+    },
+    {
+      "name": "nonce_max_bytes",
+      "group": "security",
+      "value": 128,
+      "unit": "bytes",
+      "source": "flyenv-helper function 0x574100 (main.(*AppHelper).validateFreshRequest, 0x80)"
+    },
+    {
+      "name": "nonce_cache_capacity",
+      "group": "security",
+      "value": 16384,
+      "unit": "entries",
+      "source": "flyenv-helper function 0x574100 (main.(*AppHelper).validateFreshRequest, 0x4000)"
+    },
+    {
+      "name": "window_default_width",
+      "group": "window",
+      "value": 1200,
+      "unit": "px",
+      "source": "dist/electron/main.mjs (ks.index.attrs.width)"
+    },
+    {
+      "name": "window_default_height",
+      "group": "window",
+      "value": 800,
+      "unit": "px",
+      "source": "dist/electron/main.mjs (ks.index.attrs.height)"
+    },
+    {
+      "name": "window_min_width",
+      "group": "window",
+      "value": 800,
+      "unit": "px",
+      "source": "dist/electron/main.mjs (ks.index.attrs.minWidth)"
+    },
+    {
+      "name": "window_min_height",
+      "group": "window",
+      "value": 600,
+      "unit": "px",
+      "source": "dist/electron/main.mjs (ks.index.attrs.minHeight)"
+    },
+    {
+      "name": "sidebar_expanded_width",
+      "group": "layout",
+      "value": 280,
+      "unit": "px",
+      "source": "dist/render/static/css/main.B8kHnV9I.css (#app #container>.aside)"
+    },
+    {
+      "name": "sidebar_folded_width",
+      "group": "layout",
+      "value": 45,
+      "unit": "px",
+      "source": "dist/render/static/css/main.B8kHnV9I.css (#app #container>.aside.fold)"
+    },
+    {
+      "name": "sidebar_autofold_breakpoint",
+      "group": "layout",
+      "value": 960,
+      "unit": "px",
+      "source": "dist/render/static/js/index.1gNCsMx3.js (lo)"
+    },
+    {
+      "name": "default_route",
+      "group": "navigation",
+      "value": "/startup-group",
+      "source": "dist/render/static/js/index.1gNCsMx3.js (router bd redirect)"
+    },
+    {
+      "name": "service_poll_interval_ms",
+      "group": "runtime",
+      "value": 2000,
+      "unit": "ms",
+      "source": "dist/render/static/js/index.1gNCsMx3.js (setInterval 2e3)"
+    },
+    {
+      "name": "redis_default_port",
+      "group": "services",
+      "value": 6379,
+      "unit": "port",
+      "source": "dist/electron/static/tmpl/redis.conf"
+    },
+    {
+      "name": "http_serve_default_port",
+      "group": "services",
+      "value": 8080,
+      "unit": "port",
+      "estimated": true
+    },
+    {
+      "name": "service_startup_wait_ms",
+      "group": "services",
+      "value": 2000,
+      "unit": "ms",
+      "source": "flyenv-helper function 0x5716c0 (main.launchLinuxServiceWithBinary, time.NewTimer 2000000000ns)"
+    },
+    {
+      "name": "tool_output_max_bytes",
+      "group": "tools",
+      "value": 1048576,
+      "unit": "bytes",
+      "source": "flyenv-helper function 0x580a40 (main.(*boundedToolOutput).Write, 0x100000)"
+    },
+    {
+      "name": "dns_refresh_tool_timeout_ms",
+      "group": "tools",
+      "value": 20000,
+      "unit": "ms",
+      "source": "flyenv-helper function 0x56b2c0 (main.dispatchLinux -> main.runFixedTool, 20000000000ns)"
+    },
+    {
+      "name": "linux_policy_version",
+      "group": "security",
+      "value": 50,
+      "source": "flyenv-helper function 0x56b2c0 (main.dispatchLinux, p.Version == 0x32)"
+    },
+    {
+      "name": "license_key_required",
+      "group": "licensing",
+      "value": false,
+      "source": "User request: no license key"
+    }
+  ]
+}

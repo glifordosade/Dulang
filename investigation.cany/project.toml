@@ -1,0 +1,4 @@
+name = "FlyEnv-4.21.1-x64"
+purpose = "own_or_authorized"
+format_version = 1
+allowed_tools = []

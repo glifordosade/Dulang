@@ -1,0 +1,48 @@
+{
+  "revision": 2,
+  "brief": {
+    "question": "How is FlyEnv-4.21.1-x64.deb structured and what are its core features, UI, service management, and license logic so we can rebuild a license-free Tauri (Rust) version?",
+    "purpose": "Rebuild FlyEnv-4.21.1-x64.deb as a custom license-free Tauri (Rust) desktop application.",
+    "targets": [
+      "/home/glifordosade/Downloads/FlyEnv-4.21.1-x64.deb"
+    ],
+    "constraints": [
+      "Clean-room implementation in app/ only",
+      "Use Tauri with Rust backend",
+      "No license key requirement or activation checks",
+      "Do not start dev servers or watchers"
+    ],
+    "done_when": "A working Tauri + Rust desktop application in app/ implementing FlyEnv's core local web/dev environment management features without license keys, passing cargo/tauri build and --screenshot verification."
+  },
+  "plan": [
+    {
+      "title": "Survey capture/README.md and inspect FlyEnv-4.21.1-x64.deb structure",
+      "status": "doing",
+      "why": "Understand packaging, runtime stack, and existing capture notes before deep analysis"
+    },
+    {
+      "title": "Extract/inspect app bundle and map core features, UI, and license logic",
+      "status": "todo",
+      "why": "Identify exact features, UI design tokens, IPC/backend behavior, and license checks to omit"
+    },
+    {
+      "title": "Document mechanics in app/MECHANICS.md and app/mechanics.json",
+      "status": "todo",
+      "why": "Record observed constants, paths, ports, UI structure, and rules before building"
+    },
+    {
+      "title": "Scaffold and implement license-free Tauri + Rust app in app/",
+      "status": "todo",
+      "why": "Fulfill user request using Tauri (Rust) with core features and --screenshot support"
+    },
+    {
+      "title": "Build and verify Tauri app and screenshot output",
+      "status": "todo",
+      "why": "Ensure cargo/tauri build succeeds and --screenshot produces a non-blank PNG"
+    }
+  ],
+  "hypotheses": [],
+  "findings": [],
+  "handoff": null,
+  "updated": "2026-11-29T10:39:21Z"
+}
